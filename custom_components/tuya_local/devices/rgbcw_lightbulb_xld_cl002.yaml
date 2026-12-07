@@ -24,6 +24,13 @@ entities:
             value: Scene
           - dps_val: music
             value: Music
+          - dps_val: null
+            constraint: white_led
+            conditions:
+              - dps_val: true
+                value: color_temp
+              - dps_val: false
+                value: hs
       - id: 22
         name: brightness
         type: integer
@@ -45,6 +52,16 @@ entities:
           - target_range:
               min: 2700
               max: 6500
+      - id: 107
+        name: white_led
+        type: boolean
+        optional: true
+        readonly: true
+      - id: 108
+        name: colour_led
+        type: boolean
+        optional: true
+        readonly: true
       - id: 24
         name: rgbhsv
         type: hex
